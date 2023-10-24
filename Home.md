@@ -13,13 +13,7 @@ Deletion: Enable users to remove nodes from the BST. When a node is deleted, the
 
 Search: Implement a search functionality that highlights the path followed during the search operation. This can help users understand how the binary search property works.
 
-Balancing: Implement a button that automatically balances the tree. You can choose a balancing algorithm like AVL or Red-Black trees and show how the tree is transformed to maintain balance.
-
-Traversal: Include options for in-order, pre-order, and post-order traversals. Highlight nodes as they are visited during the traversal.
-
 Random Generation: Provide a feature to generate a random Binary Search Tree, allowing users to observe the effects of various operations on different tree structures.
-
-Step-by-Step Mode: Offer a step-by-step mode that lets users perform each operation one step at a time, pausing to explain what's happening at each stage.
 
 Animations: Add animations to the operations so that users can see nodes moving and rearranging as operations are performed.
 
@@ -27,4 +21,4 @@ Animations: Add animations to the operations so that users can see nodes moving 
 
 HTML/CSS: For creating the user interface and styling the visualization.
 JavaScript: To implement the Binary Search Tree logic, user interactions, and animations.
-Canvas or SVG: Use either HTML5 Canvas or SVG for drawing and updating the tree visualization.
+Canvas: Use HTML5 Canvas for drawing and updating the tree visualization.
